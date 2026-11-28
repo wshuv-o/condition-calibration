@@ -1,0 +1,11 @@
+\begin{tabular}{lrrrrrrrrl}
+\toprule
+ & & & & \multicolumn{3}{c}{CNN} & \multicolumn{3}{c}{Best feature set}\\
+\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+Dataset & $k$ & Units & Windows & raw & calibrated & AdaBN & raw & calibrated & (set, classifier)\\
+\midrule
+SEU gearbox & 5 & 2 & 2{,}550 & 0.200 & 0.513 & 0.672 & 0.583 & \textbf{0.725} & tsfresh, RF \\
+HUST & 9 & 10 & 1{,}800 & 0.871 & 0.903 & 0.918 & 0.937 & \textbf{0.967} & TSFEL, RF \\
+Paderborn & 3 & 17 & 10{,}880 & 0.566 & 0.630 & 0.227 & 0.622 & \textbf{0.718} & TSFEL, RF \\
+\bottomrule
+\end{tabular}

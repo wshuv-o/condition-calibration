@@ -1,0 +1,24 @@
+\begin{tabular}{lrrr}
+\toprule
+ & Main datasets & Further datasets & HUST\\
+ & (six) & (Turning, Bosch, & \\
+ & & Pad.\ artificial) & \\
+\midrule
+\multicolumn{4}{l}{\emph{Share of variance} ($\eta^2$)}\\
+Design (random vs.\ held-out) & 0.456 & 0.303 & 0.358 \\
+Feature set & 0.019 & 0.159 & 0.400 \\
+Design $\times$ set & 0.008 & 0.003 & 0.023 \\
+Dataset $\times$ classifier & 0.178 & 0.179 & 0.000 \\
+Dataset $\times$ classifier $\times$ design & 0.254 & 0.197 & 0.093 \\
+Residual & 0.085 & 0.159 & 0.126 \\
+\midrule
+Package effect, random split: $\chi^2$ (df) & 39.4 (6) & 40.7 (6) & -- \\
+\quad $p$ & $6.1\times10^{-7}$ & $3.3\times10^{-7}$ & -- \\
+\quad range of set means & 0.22 & 0.36 & -- \\
+Package effect, held-out units: $\chi^2$ (df) & 3.9 (6) & 17.5 (6) & -- \\
+\quad $p$ & 0.69 & 0.0076 & -- \\
+\quad range of set means & 0.07 & 0.53 & -- \\
+\midrule
+Scores & 168 & 80 & 24 \\
+\bottomrule
+\end{tabular}

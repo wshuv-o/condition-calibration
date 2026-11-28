@@ -1,0 +1,20 @@
+\begin{tabular}{llrrrrlrrrr}
+\toprule
+ & & \multicolumn{4}{c}{R0 (metadata only)} & \multicolumn{4}{c}{Best feature set on held-out units} & \\
+\cmidrule(lr){3-6}\cmidrule(lr){7-10}
+Dataset & Clf. & random & held-out & AUC & rank & set & random & held-out & AUC & R0 $-$ set\\
+\midrule
+NASA milling & LR & 0.844 & 0.801 & 0.912 & 5 & MiniRocket & 0.881 & 0.848 & 0.910 & -0.047 \\
+ & RF & 0.890 & \textbf{0.850} & 0.942 & 1 & TSFEL & 0.872 & 0.836 & 0.930 & +0.014 \\
+Denkena milling & LR & 0.970 & \textbf{0.959} & 0.995 & 1 & mean+SD & 0.956 & 0.942 & 0.983 & +0.017 \\
+ & RF & 0.971 & \textbf{0.961} & 0.994 & 1 & tsfresh & 0.966 & 0.955 & 0.990 & +0.006 \\
+FEMTO & LR & 0.876 & \textbf{0.844} & 0.941 & 1 & TSFEL & 0.836 & 0.813 & 0.923 & +0.031 \\
+ & RF & 0.984 & \textbf{0.865} & 0.900 & 1 & tsfresh & 0.935 & 0.716 & 0.863 & +0.150 \\
+Paderborn & LR & 0.299 & 0.015 & 0.025 & 8 & catch22 & 0.856 & 0.598 & 0.720 & -0.582 \\
+ & RF & 0.321 & 0.276 & 0.437 & 8 & MiniRocket & 0.996 & 0.622 & 0.715 & -0.347 \\
+CWRU & LR & 0.377 & 0.283 & 0.538 & 8 & MiniRocket & 1.000 & 0.710 & 0.721 & -0.427 \\
+ & RF & 1.000 & 0.237 & 0.410 & 8 & mean+SD & 0.978 & 0.623 & 0.725 & -0.386 \\
+SEU gearbox & LR & 0.173 & 0.200 & 0.500 & 6 & catch22 & 0.978 & 0.477 & 0.772 & -0.277 \\
+ & RF & 0.000 & 0.200 & 0.500 & 2 & catch22 & 0.983 & 0.583 & 0.793 & -0.383 \\
+\bottomrule
+\end{tabular}
