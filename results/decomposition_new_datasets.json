@@ -1,0 +1,28 @@
+{
+ "datasets": [
+  "turning",
+  "bosch",
+  "paderborn_artificial"
+ ],
+ "n": 80,
+ "eta_squared": {
+  "block": 0.17910279389983758,
+  "design": 0.3027553292343704,
+  "set": 0.15918903545333893,
+  "design:set": 0.003189149864277131,
+  "block:design": 0.19678067507266228,
+  "Residual": 0.15898301647551366
+ },
+ "package_effect_random": {
+  "lr": 40.70810529783307,
+  "df": 6,
+  "p": 3.305439704659068e-07,
+  "range_of_set_means": 0.3610260656226729
+ },
+ "package_effect_heldout": {
+  "lr": 17.519316257821046,
+  "df": 6,
+  "p": 0.007552726105408188,
+  "range_of_set_means": 0.5319971894417785
+ }
+}

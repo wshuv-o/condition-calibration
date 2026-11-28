@@ -1,0 +1,7 @@
+{
+ "dataset": "hust",
+ "windows": 1800,
+ "device": "cuda",
+ "raw": 0.8705555555555556,
+ "calibrated": 0.9027777777777778
+}

@@ -1,0 +1,7 @@
+{
+ "dataset": "hust",
+ "windows": 1800,
+ "device": "cuda",
+ "raw_rerun": 0.8711111111111111,
+ "adabn": 0.9177777777777778
+}

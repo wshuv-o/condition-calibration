@@ -1,0 +1,7 @@
+{
+ "dataset": "seu_gearbox",
+ "windows": 2550,
+ "device": "cuda",
+ "raw_rerun": 0.2,
+ "adabn": 0.6717647058823529
+}

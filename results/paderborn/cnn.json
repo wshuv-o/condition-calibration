@@ -1,0 +1,7 @@
+{
+ "dataset": "paderborn",
+ "windows": 10880,
+ "device": "cuda",
+ "raw": 0.5661111111111111,
+ "calibrated": 0.6295833333333333
+}

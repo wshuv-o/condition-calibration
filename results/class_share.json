@@ -1,0 +1,14 @@
+{
+ "seu_gearbox": {
+  "features": 99,
+  "above_diagonal": 88,
+  "median_raw": 0.17227951789958731,
+  "median_calibrated": 0.6481990789543818
+ },
+ "hust": {
+  "features": 99,
+  "above_diagonal": 91,
+  "median_raw": 0.2942182871175754,
+  "median_calibrated": 0.5690991439305758
+ }
+}

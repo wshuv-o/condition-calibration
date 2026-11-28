@@ -1,0 +1,17 @@
+{
+ "datasets": [
+  "nasa_milling",
+  "cwru",
+  "seu_gearbox",
+  "femto",
+  "denkena",
+  "paderborn"
+ ],
+ "cells": 60,
+ "partial_spearman": 0.40038085141365337,
+ "ci": [
+  -0.15354526537055152,
+  0.6134443329196492
+ ],
+ "boot_resamples": 2000
+}

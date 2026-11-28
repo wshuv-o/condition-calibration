@@ -1,0 +1,125 @@
+{
+ "dataset": "denkena",
+ "cells": [
+  {
+   "set": "R1",
+   "kind": "logreg",
+   "raw": 0.941916456000963,
+   "transductive": 0.9476144616989688,
+   "inductive": 0.9444293968941856,
+   "gain_inductive": 0.002512940893222626,
+   "gain_transductive": 0.005698005698005826,
+   "fallback_folds": 0
+  },
+  {
+   "set": "R1",
+   "kind": "rf",
+   "raw": 0.9512158420609125,
+   "transductive": 0.955825408290197,
+   "inductive": 0.9512158420609125,
+   "gain_inductive": 0.0,
+   "gain_transductive": 0.004609566229284545,
+   "fallback_folds": 0
+  },
+  {
+   "set": "basic",
+   "kind": "logreg",
+   "raw": 0.9320251996308334,
+   "transductive": 0.9331136390995546,
+   "inductive": 0.9231421291280446,
+   "gain_inductive": -0.008883070502788804,
+   "gain_transductive": 0.0010884394687211696,
+   "fallback_folds": 0
+  },
+  {
+   "set": "basic",
+   "kind": "rf",
+   "raw": 0.9462702138758476,
+   "transductive": 0.9459341519200675,
+   "inductive": 0.9448457124513463,
+   "gain_inductive": -0.0014245014245013454,
+   "gain_transductive": -0.00033606195578017584,
+   "fallback_folds": 0
+  },
+  {
+   "set": "catch22",
+   "kind": "logreg",
+   "raw": 0.8879308615224109,
+   "transductive": 0.9214618193491433,
+   "inductive": 0.8728532161630753,
+   "gain_inductive": -0.015077645359335534,
+   "gain_transductive": 0.03353095782673243,
+   "fallback_folds": 0
+  },
+  {
+   "set": "catch22",
+   "kind": "rf",
+   "raw": 0.9110739938204727,
+   "transductive": 0.9448457124513463,
+   "inductive": 0.941916456000963,
+   "gain_inductive": 0.03084246218049025,
+   "gain_transductive": 0.03377171863087358,
+   "fallback_folds": 0
+  },
+  {
+   "set": "tsfel",
+   "kind": "logreg",
+   "raw": 0.9240550138437462,
+   "transductive": 0.9349544560812166,
+   "inductive": 0.9181011997913406,
+   "gain_inductive": -0.005953814052405582,
+   "gain_transductive": 0.010899442237470414,
+   "fallback_folds": 0
+  },
+  {
+   "set": "tsfel",
+   "kind": "rf",
+   "raw": 0.9273353798001684,
+   "transductive": 0.9392279603547209,
+   "inductive": 0.9327775771437743,
+   "gain_inductive": 0.005442197343605848,
+   "gain_transductive": 0.011892580554552445,
+   "fallback_folds": 0
+  },
+  {
+   "set": "minirocket",
+   "kind": "logreg",
+   "raw": 0.9007664218931825,
+   "transductive": 0.9030235544320051,
+   "inductive": 0.8842492275590867,
+   "gain_inductive": -0.01651719433409571,
+   "gain_transductive": 0.002257132538822648,
+   "fallback_folds": 0
+  },
+  {
+   "set": "minirocket",
+   "kind": "rf",
+   "raw": 0.9259911319770475,
+   "transductive": 0.9327775771437743,
+   "inductive": 0.934538140524056,
+   "gain_inductive": 0.008547008547008517,
+   "gain_transductive": 0.006786445166726773,
+   "fallback_folds": 0
+  },
+  {
+   "set": "seglearn",
+   "kind": "logreg",
+   "raw": 0.9295925123389912,
+   "transductive": 0.9362987039043378,
+   "inductive": 0.9302646362505518,
+   "gain_inductive": 0.0006721239115605737,
+   "gain_transductive": 0.006706191565346575,
+   "fallback_folds": 0
+  },
+  {
+   "set": "seglearn",
+   "kind": "rf",
+   "raw": 0.93847558284178,
+   "transductive": 0.9392279603547209,
+   "inductive": 0.9380592672846194,
+   "gain_inductive": -0.00041631555716059587,
+   "gain_transductive": 0.0007523775129408827,
+   "fallback_folds": 0
+  }
+ ]
+}

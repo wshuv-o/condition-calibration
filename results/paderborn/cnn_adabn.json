@@ -1,0 +1,7 @@
+{
+ "dataset": "paderborn",
+ "windows": 10880,
+ "device": "cuda",
+ "raw_rerun": 0.5523611111111112,
+ "adabn": 0.22680555555555557
+}

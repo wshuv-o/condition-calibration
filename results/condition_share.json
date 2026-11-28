@@ -1,0 +1,786 @@
+{
+ "cells": 106,
+ "spearman_cells": 0.3127281740341252,
+ "p_cells": 0.0010991849784529936,
+ "per_dataset": {
+  "seu_gearbox": {
+   "median_share": 0.709757404306694,
+   "median_gain": 0.41019607843137257
+  },
+  "cwru": {
+   "median_share": 0.009654120211700012,
+   "median_gain": 0.005268199233716464
+  },
+  "paderborn": {
+   "median_share": 0.04713913406667155,
+   "median_gain": 0.08451388888888889
+  },
+  "paderborn_artificial": {
+   "median_share": 0.06285232495009109,
+   "median_gain": -0.024444444444444463
+  },
+  "femto": {
+   "median_share": 0.014849963892068191,
+   "median_gain": 0.003410575542929284
+  },
+  "nasa_milling": {
+   "median_share": 0.1726360019289801,
+   "median_gain": 0.05404135338345856
+  },
+  "denkena": {
+   "median_share": 0.3230559579432207,
+   "median_gain": 0.006202098631676201
+  },
+  "hust": {
+   "median_share": 0.13039861733895072,
+   "median_gain": 0.185
+  }
+ },
+ "spearman_datasets": 0.5714285714285715,
+ "p_datasets": 0.1389599571607067,
+ "label": "exploratory",
+ "rows": [
+  {
+   "dataset": "seu_gearbox",
+   "set": "R1",
+   "kind": "logreg",
+   "condition_share": 0.44500992384513166,
+   "gain": 0.33294117647058824
+  },
+  {
+   "dataset": "seu_gearbox",
+   "set": "R1",
+   "kind": "rf",
+   "condition_share": 0.44500992384513166,
+   "gain": 0.4180392156862744
+  },
+  {
+   "dataset": "seu_gearbox",
+   "set": "basic",
+   "kind": "logreg",
+   "condition_share": 0.709757404306694,
+   "gain": 0.21803921568627455
+  },
+  {
+   "dataset": "seu_gearbox",
+   "set": "basic",
+   "kind": "rf",
+   "condition_share": 0.709757404306694,
+   "gain": 0.40901960784313723
+  },
+  {
+   "dataset": "seu_gearbox",
+   "set": "catch22",
+   "kind": "logreg",
+   "condition_share": 0.10901031579741886,
+   "gain": 0.020000000000000018
+  },
+  {
+   "dataset": "seu_gearbox",
+   "set": "catch22",
+   "kind": "rf",
+   "condition_share": 0.10901031579741886,
+   "gain": -0.1568627450980392
+  },
+  {
+   "dataset": "seu_gearbox",
+   "set": "minirocket",
+   "kind": "logreg",
+   "condition_share": 0.7991040702447842,
+   "gain": 0.4388235294117648
+  },
+  {
+   "dataset": "seu_gearbox",
+   "set": "minirocket",
+   "kind": "rf",
+   "condition_share": 0.7991040702447842,
+   "gain": 0.5137254901960784
+  },
+  {
+   "dataset": "seu_gearbox",
+   "set": "seglearn",
+   "kind": "logreg",
+   "condition_share": 0.709757404306694,
+   "gain": 0.2882352941176471
+  },
+  {
+   "dataset": "seu_gearbox",
+   "set": "seglearn",
+   "kind": "rf",
+   "condition_share": 0.709757404306694,
+   "gain": 0.41372549019607846
+  },
+  {
+   "dataset": "seu_gearbox",
+   "set": "tsfel",
+   "kind": "logreg",
+   "condition_share": 0.7513126792532536,
+   "gain": 0.38980392156862753
+  },
+  {
+   "dataset": "seu_gearbox",
+   "set": "tsfel",
+   "kind": "rf",
+   "condition_share": 0.7513126792532536,
+   "gain": 0.4113725490196079
+  },
+  {
+   "dataset": "seu_gearbox",
+   "set": "tsfresh",
+   "kind": "logreg",
+   "condition_share": 0.0006413486716200406,
+   "gain": 0.41568627450980394
+  },
+  {
+   "dataset": "seu_gearbox",
+   "set": "tsfresh",
+   "kind": "rf",
+   "condition_share": 0.0006413486716200406,
+   "gain": 0.5254901960784313
+  },
+  {
+   "dataset": "cwru",
+   "set": "R1",
+   "kind": "logreg",
+   "condition_share": 0.0177864487382711,
+   "gain": 0.009578544061302707
+  },
+  {
+   "dataset": "cwru",
+   "set": "R1",
+   "kind": "rf",
+   "condition_share": 0.0177864487382711,
+   "gain": 0.04212912645873801
+  },
+  {
+   "dataset": "cwru",
+   "set": "basic",
+   "kind": "logreg",
+   "condition_share": 0.0067748418498648055,
+   "gain": 0.07081810097816421
+  },
+  {
+   "dataset": "cwru",
+   "set": "basic",
+   "kind": "rf",
+   "condition_share": 0.0067748418498648055,
+   "gain": -0.023932637310762006
+  },
+  {
+   "dataset": "cwru",
+   "set": "catch22",
+   "kind": "logreg",
+   "condition_share": 0.0119906941895097,
+   "gain": -0.04583429393230798
+  },
+  {
+   "dataset": "cwru",
+   "set": "catch22",
+   "kind": "rf",
+   "condition_share": 0.0119906941895097,
+   "gain": -0.021854998957063998
+  },
+  {
+   "dataset": "cwru",
+   "set": "minirocket",
+   "kind": "logreg",
+   "condition_share": 0.008185685506630784,
+   "gain": -0.0009551098376312517
+  },
+  {
+   "dataset": "cwru",
+   "set": "minirocket",
+   "kind": "rf",
+   "condition_share": 0.008185685506630784,
+   "gain": -0.15307556345991286
+  },
+  {
+   "dataset": "cwru",
+   "set": "seglearn",
+   "kind": "logreg",
+   "condition_share": 0.009697523711924635,
+   "gain": 0.021086519777360535
+  },
+  {
+   "dataset": "cwru",
+   "set": "seglearn",
+   "kind": "rf",
+   "condition_share": 0.009697523711924635,
+   "gain": 0.014334881269966793
+  },
+  {
+   "dataset": "cwru",
+   "set": "tsfel",
+   "kind": "logreg",
+   "condition_share": 0.009654120211700012,
+   "gain": 0.06493649068493457
+  },
+  {
+   "dataset": "cwru",
+   "set": "tsfel",
+   "kind": "rf",
+   "condition_share": 0.009654120211700012,
+   "gain": 0.0009578544061302208
+  },
+  {
+   "dataset": "cwru",
+   "set": "tsfresh",
+   "kind": "logreg",
+   "condition_share": 0.0001651054130623056,
+   "gain": -0.007635389564052852
+  },
+  {
+   "dataset": "cwru",
+   "set": "tsfresh",
+   "kind": "rf",
+   "condition_share": 0.0001651054130623056,
+   "gain": 0.2094627232706474
+  },
+  {
+   "dataset": "paderborn",
+   "set": "R1",
+   "kind": "logreg",
+   "condition_share": 0.13292542346225805,
+   "gain": 0.004166666666666652
+  },
+  {
+   "dataset": "paderborn",
+   "set": "R1",
+   "kind": "rf",
+   "condition_share": 0.13292542346225805,
+   "gain": 0.11972222222222206
+  },
+  {
+   "dataset": "paderborn",
+   "set": "basic",
+   "kind": "logreg",
+   "condition_share": 0.04713913406667155,
+   "gain": -0.04013888888888878
+  },
+  {
+   "dataset": "paderborn",
+   "set": "basic",
+   "kind": "rf",
+   "condition_share": 0.04713913406667155,
+   "gain": 0.04125000000000012
+  },
+  {
+   "dataset": "paderborn",
+   "set": "catch22",
+   "kind": "logreg",
+   "condition_share": 0.036111193215437654,
+   "gain": 0.07527777777777778
+  },
+  {
+   "dataset": "paderborn",
+   "set": "catch22",
+   "kind": "rf",
+   "condition_share": 0.036111193215437654,
+   "gain": 0.04125000000000012
+  },
+  {
+   "dataset": "paderborn",
+   "set": "minirocket",
+   "kind": "logreg",
+   "condition_share": 0.4884177758191876,
+   "gain": 0.1677777777777778
+  },
+  {
+   "dataset": "paderborn",
+   "set": "minirocket",
+   "kind": "rf",
+   "condition_share": 0.4884177758191876,
+   "gain": 0.09222222222222232
+  },
+  {
+   "dataset": "paderborn",
+   "set": "seglearn",
+   "kind": "logreg",
+   "condition_share": 0.11388926008203967,
+   "gain": 0.07680555555555546
+  },
+  {
+   "dataset": "paderborn",
+   "set": "seglearn",
+   "kind": "rf",
+   "condition_share": 0.11388926008203967,
+   "gain": 0.09958333333333325
+  },
+  {
+   "dataset": "paderborn",
+   "set": "tsfel",
+   "kind": "logreg",
+   "condition_share": 0.045687670347851816,
+   "gain": 0.1216666666666667
+  },
+  {
+   "dataset": "paderborn",
+   "set": "tsfel",
+   "kind": "rf",
+   "condition_share": 0.045687670347851816,
+   "gain": 0.09847222222222218
+  },
+  {
+   "dataset": "paderborn",
+   "set": "tsfresh",
+   "kind": "logreg",
+   "condition_share": 5.5405616488551495e-05,
+   "gain": 0.0708333333333333
+  },
+  {
+   "dataset": "paderborn",
+   "set": "tsfresh",
+   "kind": "rf",
+   "condition_share": 5.5405616488551495e-05,
+   "gain": 0.12694444444444442
+  },
+  {
+   "dataset": "paderborn_artificial",
+   "set": "R1",
+   "kind": "logreg",
+   "condition_share": 0.07540527654963207,
+   "gain": 0.010416666666666685
+  },
+  {
+   "dataset": "paderborn_artificial",
+   "set": "R1",
+   "kind": "rf",
+   "condition_share": 0.07540527654963207,
+   "gain": -0.020694444444444404
+  },
+  {
+   "dataset": "paderborn_artificial",
+   "set": "basic",
+   "kind": "logreg",
+   "condition_share": 0.011516088437397572,
+   "gain": -0.059027777777777846
+  },
+  {
+   "dataset": "paderborn_artificial",
+   "set": "basic",
+   "kind": "rf",
+   "condition_share": 0.011516088437397572,
+   "gain": -0.05805555555555553
+  },
+  {
+   "dataset": "paderborn_artificial",
+   "set": "catch22",
+   "kind": "logreg",
+   "condition_share": 0.05029937335055012,
+   "gain": -0.024722222222222257
+  },
+  {
+   "dataset": "paderborn_artificial",
+   "set": "catch22",
+   "kind": "rf",
+   "condition_share": 0.05029937335055012,
+   "gain": -0.06652777777777777
+  },
+  {
+   "dataset": "paderborn_artificial",
+   "set": "minirocket",
+   "kind": "logreg",
+   "condition_share": 0.46408152710703177,
+   "gain": -0.02416666666666667
+  },
+  {
+   "dataset": "paderborn_artificial",
+   "set": "minirocket",
+   "kind": "rf",
+   "condition_share": 0.46408152710703177,
+   "gain": -0.013055555555555542
+  },
+  {
+   "dataset": "paderborn_artificial",
+   "set": "seglearn",
+   "kind": "logreg",
+   "condition_share": 0.09578526443620583,
+   "gain": 0.024861111111111167
+  },
+  {
+   "dataset": "paderborn_artificial",
+   "set": "seglearn",
+   "kind": "rf",
+   "condition_share": 0.09578526443620583,
+   "gain": -0.10861111111111121
+  },
+  {
+   "dataset": "paderborn_artificial",
+   "set": "tsfel",
+   "kind": "logreg",
+   "condition_share": 0.014561704644976555,
+   "gain": 0.025555555555555554
+  },
+  {
+   "dataset": "paderborn_artificial",
+   "set": "tsfel",
+   "kind": "rf",
+   "condition_share": 0.014561704644976555,
+   "gain": -0.10125
+  },
+  {
+   "dataset": "femto",
+   "set": "R1",
+   "kind": "logreg",
+   "condition_share": 0.008865133353952802,
+   "gain": -0.04163209843528748
+  },
+  {
+   "dataset": "femto",
+   "set": "R1",
+   "kind": "rf",
+   "condition_share": 0.008865133353952802,
+   "gain": -0.08279581411608161
+  },
+  {
+   "dataset": "femto",
+   "set": "basic",
+   "kind": "logreg",
+   "condition_share": 0.014849963892068191,
+   "gain": -0.011614523006735378
+  },
+  {
+   "dataset": "femto",
+   "set": "basic",
+   "kind": "rf",
+   "condition_share": 0.014849963892068191,
+   "gain": 0.01726089120793617
+  },
+  {
+   "dataset": "femto",
+   "set": "catch22",
+   "kind": "logreg",
+   "condition_share": 0.024503726917672764,
+   "gain": 0.03630228126162893
+  },
+  {
+   "dataset": "femto",
+   "set": "catch22",
+   "kind": "rf",
+   "condition_share": 0.024503726917672764,
+   "gain": 0.07262953219718637
+  },
+  {
+   "dataset": "femto",
+   "set": "minirocket",
+   "kind": "logreg",
+   "condition_share": 0.15957938471059568,
+   "gain": -0.02025161376586193
+  },
+  {
+   "dataset": "femto",
+   "set": "minirocket",
+   "kind": "rf",
+   "condition_share": 0.15957938471059568,
+   "gain": 0.019314848256875128
+  },
+  {
+   "dataset": "femto",
+   "set": "seglearn",
+   "kind": "logreg",
+   "condition_share": 0.01222212730091777,
+   "gain": -0.027342195688140003
+  },
+  {
+   "dataset": "femto",
+   "set": "seglearn",
+   "kind": "rf",
+   "condition_share": 0.01222212730091777,
+   "gain": 0.006847328969815658
+  },
+  {
+   "dataset": "femto",
+   "set": "tsfel",
+   "kind": "logreg",
+   "condition_share": 0.017823654059074295,
+   "gain": -0.035127498376971156
+  },
+  {
+   "dataset": "femto",
+   "set": "tsfel",
+   "kind": "rf",
+   "condition_share": 0.017823654059074295,
+   "gain": 0.011266558518444603
+  },
+  {
+   "dataset": "femto",
+   "set": "tsfresh",
+   "kind": "logreg",
+   "condition_share": 0.00032131049502482695,
+   "gain": -2.617788395709031e-05
+  },
+  {
+   "dataset": "femto",
+   "set": "tsfresh",
+   "kind": "rf",
+   "condition_share": 0.00032131049502482695,
+   "gain": 0.023970886971146355
+  },
+  {
+   "dataset": "nasa_milling",
+   "set": "R1",
+   "kind": "logreg",
+   "condition_share": -0.018368122510450613,
+   "gain": 0.08458646616541354
+  },
+  {
+   "dataset": "nasa_milling",
+   "set": "R1",
+   "kind": "rf",
+   "condition_share": -0.018368122510450613,
+   "gain": 0.03458646616541339
+  },
+  {
+   "dataset": "nasa_milling",
+   "set": "basic",
+   "kind": "logreg",
+   "condition_share": 0.03018969070097227,
+   "gain": 0.040037593984962316
+  },
+  {
+   "dataset": "nasa_milling",
+   "set": "basic",
+   "kind": "rf",
+   "condition_share": 0.03018969070097227,
+   "gain": 0.0680451127819548
+  },
+  {
+   "dataset": "nasa_milling",
+   "set": "catch22",
+   "kind": "logreg",
+   "condition_share": 0.1726360019289801,
+   "gain": 0.0345864661654135
+  },
+  {
+   "dataset": "nasa_milling",
+   "set": "catch22",
+   "kind": "rf",
+   "condition_share": 0.1726360019289801,
+   "gain": -0.0005639097744360999
+  },
+  {
+   "dataset": "nasa_milling",
+   "set": "minirocket",
+   "kind": "logreg",
+   "condition_share": 0.2699399198335103,
+   "gain": -0.013157894736842035
+  },
+  {
+   "dataset": "nasa_milling",
+   "set": "minirocket",
+   "kind": "rf",
+   "condition_share": 0.2699399198335103,
+   "gain": 0.0680451127819548
+  },
+  {
+   "dataset": "nasa_milling",
+   "set": "seglearn",
+   "kind": "logreg",
+   "condition_share": 0.19717417083831437,
+   "gain": 0.02857142857142858
+  },
+  {
+   "dataset": "nasa_milling",
+   "set": "seglearn",
+   "kind": "rf",
+   "condition_share": 0.19717417083831437,
+   "gain": 0.07575187969924801
+  },
+  {
+   "dataset": "nasa_milling",
+   "set": "tsfel",
+   "kind": "logreg",
+   "condition_share": 0.2896014331708694,
+   "gain": 0.07631578947368411
+  },
+  {
+   "dataset": "nasa_milling",
+   "set": "tsfel",
+   "kind": "rf",
+   "condition_share": 0.2896014331708694,
+   "gain": 0.07462406015037581
+  },
+  {
+   "dataset": "nasa_milling",
+   "set": "tsfresh",
+   "kind": "logreg",
+   "condition_share": 0.03062865144382991,
+   "gain": 0.012593984962406046
+  },
+  {
+   "dataset": "nasa_milling",
+   "set": "tsfresh",
+   "kind": "rf",
+   "condition_share": 0.03062865144382991,
+   "gain": 0.07349624060150384
+  },
+  {
+   "dataset": "denkena",
+   "set": "R1",
+   "kind": "logreg",
+   "condition_share": 0.23729981684918453,
+   "gain": 0.005698005698005826
+  },
+  {
+   "dataset": "denkena",
+   "set": "R1",
+   "kind": "rf",
+   "condition_share": 0.23729981684918453,
+   "gain": 0.004609566229284545
+  },
+  {
+   "dataset": "denkena",
+   "set": "basic",
+   "kind": "logreg",
+   "condition_share": 0.28264902490220145,
+   "gain": 0.0010884394687211696
+  },
+  {
+   "dataset": "denkena",
+   "set": "basic",
+   "kind": "rf",
+   "condition_share": 0.28264902490220145,
+   "gain": -0.00033606195578017584
+  },
+  {
+   "dataset": "denkena",
+   "set": "catch22",
+   "kind": "logreg",
+   "condition_share": 0.3634628909842399,
+   "gain": 0.03353095782673243
+  },
+  {
+   "dataset": "denkena",
+   "set": "catch22",
+   "kind": "rf",
+   "condition_share": 0.3634628909842399,
+   "gain": 0.03377171863087358
+  },
+  {
+   "dataset": "denkena",
+   "set": "minirocket",
+   "kind": "logreg",
+   "condition_share": 0.543768345766505,
+   "gain": 0.002257132538822648
+  },
+  {
+   "dataset": "denkena",
+   "set": "minirocket",
+   "kind": "rf",
+   "condition_share": 0.543768345766505,
+   "gain": 0.006786445166726773
+  },
+  {
+   "dataset": "denkena",
+   "set": "seglearn",
+   "kind": "logreg",
+   "condition_share": 0.26153167152743184,
+   "gain": 0.006706191565346575
+  },
+  {
+   "dataset": "denkena",
+   "set": "seglearn",
+   "kind": "rf",
+   "condition_share": 0.26153167152743184,
+   "gain": 0.0007523775129408827
+  },
+  {
+   "dataset": "denkena",
+   "set": "tsfel",
+   "kind": "logreg",
+   "condition_share": 0.48873669595667024,
+   "gain": 0.010899442237470414
+  },
+  {
+   "dataset": "denkena",
+   "set": "tsfel",
+   "kind": "rf",
+   "condition_share": 0.48873669595667024,
+   "gain": 0.011892580554552445
+  },
+  {
+   "dataset": "hust",
+   "set": "R1",
+   "kind": "logreg",
+   "condition_share": 0.11457097816234806,
+   "gain": 0.2783333333333334
+  },
+  {
+   "dataset": "hust",
+   "set": "R1",
+   "kind": "rf",
+   "condition_share": 0.11457097816234806,
+   "gain": 0.30444444444444435
+  },
+  {
+   "dataset": "hust",
+   "set": "basic",
+   "kind": "logreg",
+   "condition_share": 0.18020560148044185,
+   "gain": 0.09999999999999987
+  },
+  {
+   "dataset": "hust",
+   "set": "basic",
+   "kind": "rf",
+   "condition_share": 0.18020560148044185,
+   "gain": 0.2577777777777779
+  },
+  {
+   "dataset": "hust",
+   "set": "catch22",
+   "kind": "logreg",
+   "condition_share": 0.05433719614925389,
+   "gain": 0.08833333333333337
+  },
+  {
+   "dataset": "hust",
+   "set": "catch22",
+   "kind": "rf",
+   "condition_share": 0.05433719614925389,
+   "gain": 0.06555555555555559
+  },
+  {
+   "dataset": "hust",
+   "set": "minirocket",
+   "kind": "logreg",
+   "condition_share": 0.5327281404524322,
+   "gain": 0.08611111111111092
+  },
+  {
+   "dataset": "hust",
+   "set": "minirocket",
+   "kind": "rf",
+   "condition_share": 0.5327281404524322,
+   "gain": 0.2827777777777779
+  },
+  {
+   "dataset": "hust",
+   "set": "seglearn",
+   "kind": "logreg",
+   "condition_share": 0.06387315434056501,
+   "gain": 0.12944444444444447
+  },
+  {
+   "dataset": "hust",
+   "set": "seglearn",
+   "kind": "rf",
+   "condition_share": 0.06387315434056501,
+   "gain": 0.24777777777777754
+  },
+  {
+   "dataset": "hust",
+   "set": "tsfel",
+   "kind": "logreg",
+   "condition_share": 0.14622625651555338,
+   "gain": 0.02777777777777779
+  },
+  {
+   "dataset": "hust",
+   "set": "tsfel",
+   "kind": "rf",
+   "condition_share": 0.14622625651555338,
+   "gain": 0.24055555555555552
+  }
+ ]
+}

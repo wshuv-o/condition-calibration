@@ -1,0 +1,89 @@
+{
+ "checks": [
+  {
+   "set": "R1",
+   "kind": "logreg",
+   "recomputed": 0.2,
+   "published": 0.2,
+   "ok": true
+  },
+  {
+   "set": "R1",
+   "kind": "rf",
+   "recomputed": 0.2,
+   "published": 0.2,
+   "ok": true
+  },
+  {
+   "set": "basic",
+   "kind": "logreg",
+   "recomputed": 0.27999999999999997,
+   "published": 0.27999999999999997,
+   "ok": true
+  },
+  {
+   "set": "basic",
+   "kind": "rf",
+   "recomputed": 0.2,
+   "published": 0.2,
+   "ok": true
+  },
+  {
+   "set": "catch22",
+   "kind": "logreg",
+   "recomputed": 0.4772549019607843,
+   "published": 0.4772549019607843,
+   "ok": true
+  },
+  {
+   "set": "catch22",
+   "kind": "rf",
+   "recomputed": 0.5831372549019608,
+   "published": 0.5831372549019608,
+   "ok": true
+  },
+  {
+   "set": "tsfel",
+   "kind": "logreg",
+   "recomputed": 0.2011764705882353,
+   "published": 0.2011764705882353,
+   "ok": true
+  },
+  {
+   "set": "tsfel",
+   "kind": "rf",
+   "recomputed": 0.2,
+   "published": 0.2,
+   "ok": true
+  },
+  {
+   "set": "tsfresh",
+   "kind": "logreg",
+   "recomputed": 0.20431372549019605,
+   "published": 0.20431372549019605,
+   "ok": true
+  },
+  {
+   "set": "tsfresh",
+   "kind": "rf",
+   "recomputed": 0.2,
+   "published": 0.2,
+   "ok": true
+  },
+  {
+   "set": "minirocket",
+   "kind": "logreg",
+   "recomputed": 0.2,
+   "published": 0.2,
+   "ok": true
+  },
+  {
+   "set": "minirocket",
+   "kind": "rf",
+   "recomputed": 0.2,
+   "published": 0.2,
+   "ok": true
+  }
+ ],
+ "pass": true
+}

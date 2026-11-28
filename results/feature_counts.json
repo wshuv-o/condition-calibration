@@ -1,0 +1,79 @@
+{
+ "nasa_milling": {
+  "R1": 12,
+  "basic": 66,
+  "catch22": 132,
+  "tsfel": 270,
+  "tsfresh": 4662,
+  "seglearn": 66,
+  "minirocket": 9996
+ },
+ "denkena": {
+  "R1": 6,
+  "basic": 33,
+  "catch22": 66,
+  "tsfel": 135,
+  "seglearn": 33,
+  "minirocket": 9996
+ },
+ "femto": {
+  "R1": 4,
+  "basic": 22,
+  "catch22": 44,
+  "tsfel": 90,
+  "tsfresh": 1554,
+  "seglearn": 22,
+  "minirocket": 9996
+ },
+ "paderborn": {
+  "R1": 2,
+  "basic": 11,
+  "catch22": 22,
+  "tsfel": 45,
+  "tsfresh": 777,
+  "seglearn": 11,
+  "minirocket": 9996
+ },
+ "cwru": {
+  "R1": 4,
+  "basic": 22,
+  "catch22": 44,
+  "tsfel": 90,
+  "tsfresh": 1554,
+  "seglearn": 22,
+  "minirocket": 9996
+ },
+ "seu_gearbox": {
+  "R1": 6,
+  "basic": 33,
+  "catch22": 66,
+  "tsfel": 135,
+  "tsfresh": 2331,
+  "seglearn": 33,
+  "minirocket": 9996
+ },
+ "paderborn_artificial": {
+  "R1": 2,
+  "basic": 11,
+  "catch22": 22,
+  "tsfel": 45,
+  "seglearn": 11,
+  "minirocket": 9996
+ },
+ "hust": {
+  "R1": 6,
+  "basic": 33,
+  "catch22": 66,
+  "tsfel": 135,
+  "seglearn": 33,
+  "minirocket": 9996
+ },
+ "xjtu": {
+  "R1": 4,
+  "basic": 22,
+  "catch22": 44,
+  "tsfel": 90,
+  "seglearn": 22,
+  "minirocket": 9996
+ }
+}

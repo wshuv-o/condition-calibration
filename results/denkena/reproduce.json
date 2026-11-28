@@ -1,0 +1,79 @@
+{
+ "checks": [
+  {
+   "set": "R1",
+   "kind": "logreg",
+   "recomputed": 0.941916456000963,
+   "published": 0.941916456000963,
+   "ok": true
+  },
+  {
+   "set": "R1",
+   "kind": "rf",
+   "recomputed": 0.9512158420609125,
+   "published": 0.9512158420609125,
+   "ok": true
+  },
+  {
+   "set": "basic",
+   "kind": "logreg",
+   "recomputed": 0.9320251996308334,
+   "published": 0.9320251996308334,
+   "ok": true
+  },
+  {
+   "set": "basic",
+   "kind": "rf",
+   "recomputed": 0.9462702138758476,
+   "published": 0.9462702138758476,
+   "ok": true
+  },
+  {
+   "set": "catch22",
+   "kind": "logreg",
+   "recomputed": 0.8879308615224109,
+   "published": 0.8879308615224109,
+   "ok": true
+  },
+  {
+   "set": "catch22",
+   "kind": "rf",
+   "recomputed": 0.9110739938204727,
+   "published": 0.9110739938204727,
+   "ok": true
+  },
+  {
+   "set": "tsfel",
+   "kind": "logreg",
+   "recomputed": 0.9240550138437462,
+   "published": 0.9240550138437462,
+   "ok": true
+  },
+  {
+   "set": "tsfel",
+   "kind": "rf",
+   "recomputed": 0.9273353798001684,
+   "published": 0.9273353798001684,
+   "ok": true
+  },
+  {
+   "set": "tsfresh",
+   "skipped": "tsfresh cache not available"
+  },
+  {
+   "set": "minirocket",
+   "kind": "logreg",
+   "recomputed": 0.9007664218931825,
+   "published": 0.9007664218931825,
+   "ok": true
+  },
+  {
+   "set": "minirocket",
+   "kind": "rf",
+   "recomputed": 0.9259911319770475,
+   "published": 0.9259911319770475,
+   "ok": true
+  }
+ ],
+ "pass": true
+}

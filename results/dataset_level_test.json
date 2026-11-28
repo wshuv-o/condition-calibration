@@ -1,0 +1,47 @@
+{
+ "median_gain_per_dataset": {
+  "seu_gearbox": 0.41019607843137257,
+  "paderborn": 0.08451388888888889,
+  "nasa_milling": 0.05404135338345856,
+  "denkena": 0.006202098631676201,
+  "cwru": 0.005268199233716464,
+  "femto": 0.003410575542929284,
+  "paderborn_artificial": -0.024444444444444463,
+  "hust": 0.185,
+  "xjtu": 0.022081413210445433
+ },
+ "all_nine": {
+  "datasets": [
+   "seu_gearbox",
+   "paderborn",
+   "nasa_milling",
+   "denkena",
+   "cwru",
+   "femto",
+   "paderborn_artificial",
+   "hust",
+   "xjtu"
+  ],
+  "positive": 8,
+  "n": 9,
+  "wilcoxon_W": 5.0,
+  "wilcoxon_p": 0.0390625,
+  "sign_test_p": 0.0390625
+ },
+ "development_seven": {
+  "datasets": [
+   "seu_gearbox",
+   "paderborn",
+   "nasa_milling",
+   "denkena",
+   "cwru",
+   "femto",
+   "paderborn_artificial"
+  ],
+  "positive": 6,
+  "n": 7,
+  "wilcoxon_W": 4.0,
+  "wilcoxon_p": 0.109375,
+  "sign_test_p": 0.125
+ }
+}

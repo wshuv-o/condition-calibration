@@ -1,0 +1,7 @@
+{
+ "dataset": "seu_gearbox",
+ "windows": 2550,
+ "device": "cuda",
+ "raw": 0.2,
+ "calibrated": 0.5133333333333333
+}
