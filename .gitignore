@@ -1,0 +1,9 @@
+datasets/
+results/*/features/
+*.npy
+!figures/architecture_data/*.npy
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+.pytest_cache/
